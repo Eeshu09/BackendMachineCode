@@ -1,0 +1,6 @@
+@BackendMachineCode_HostAddress = http://localhost:5049
+
+GET {{BackendMachineCode_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
